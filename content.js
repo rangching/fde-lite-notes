@@ -11,6 +11,7 @@ window.SERIES = {
   short: "FDE 實作課",
   brand: "FDE<b>·</b>Lite<span class=\"long\"> 實作營</span>",
   storeKey: "fde-lite-tw",
+  platformRepo: "https://github.com/rangching/fde-lite-platform",
   eyebrow: "Forward Deployed Engineering · 10 個步驟",
   heroTitle: "用開源工具，為台灣中小企業蓋一座自己的 AI 營運大腦",
   lead: "跟著虛構連鎖店「日光茶咖」，從現場訪談、資料整合、本體建模，一路做到會查資料、會提案、會留稽核紀錄的 AI Agent。每個步驟都有影片、指令、檢核點和小測驗，做完就升級。",

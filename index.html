@@ -413,6 +413,7 @@ function vHome() {
       <div class="cta">
         ${nu ? `<a class="btn pri" href="#/step/${nu.id}">▶ ${done ? "繼續" : "開始"}步驟 ${pad(nu.no)}：${esc(nu.title)}</a>` : `<a class="btn pri" href="#/skills">🏆 全部完成！看能力地圖</a>`}
         <a class="btn" href="#/arch">看平台架構</a>
+        ${SERIES.platformRepo ? `<a class="btn" href="${esc(SERIES.platformRepo)}" target="_blank" rel="noopener">⬇ 實作檔（GitHub）</a>` : ""}
       </div>
       <p class="muted" style="margin:18px 0 0;font-size:13px">💡 ${esc(SERIES.tagline)}</p>
     </div>
@@ -466,7 +467,7 @@ function vHome() {
 
 function vCourse() {
   return `<h1>入門課程 <span class="muted" style="font-size:16px;font-weight:400">10 個步驟 · 每步約 15 分鐘影片</span></h1>
-  <p class="muted" style="max-width:760px">每個步驟都有：影片一步一步帶著做、要打的指令、檢核點、常見錯誤、看片前三問、練習題與測驗。實作檔在 <span class="kbd">platform/steps/</span>，任何一步都能從檢查點接續。</p>
+  <p class="muted" style="max-width:760px">每個步驟都有：影片一步一步帶著做、要打的指令、檢核點、常見錯誤、看片前三問、練習題與測驗。實作檔在 ${SERIES.platformRepo ? `<a href="${esc(SERIES.platformRepo)}" target="_blank" rel="noopener">fde-lite-platform ↗</a>` : "platform/"}（<span class="kbd">git clone</span> 後照 STEPS.md 做），每一步都有參考解答 run.sh 與檢核 check.sh。</p>
   ${SERIES.phases.map(p => `<div class="phase"><h3>${p.badge} ${esc(p.name)} <span class="pill">${esc(p.range)}</span></h3><p class="muted" style="margin-top:-4px">${esc(p.desc)}</p>
     <div class="steps">${UNITS.filter(u => u.phase === p.id).map(u => `<a class="card stepcard ${S.done[u.id] ? "done" : ""}" href="#/step/${u.id}">
       <div class="no">${S.done[u.id] ? "✓" : pad(u.no)}</div>
@@ -500,8 +501,8 @@ function vStep(id) {
     <div class="blk pre"><h3>🤔 看片前三問 <small class="muted" style="font-weight:400;font-size:13px">先想一想，再點開答案</small></h3>
       ${u.pre.map(p => `<details><summary>${esc(p.q)}</summary><p>${esc(p.a)}</p></details>`).join("")}</div>
 
-    <div class="blk"><h3>⌨️ 跟著打的指令 <span class="pill">${esc(u.folder)}</span></h3>
-      <div class="cmds"><div class="ttl"><span><i></i><i></i><i></i> platform/</span><button class="copy" data-copy="${esc(u.commands.join("\n"))}">複製全部</button></div>
+    <div class="blk"><h3>⌨️ 跟著打的指令 ${SERIES.platformRepo ? `<a class="pill teal" href="${esc(SERIES.platformRepo)}/tree/main/${esc(u.folder)}" target="_blank" rel="noopener">${esc(u.folder)} ↗</a>` : `<span class="pill">${esc(u.folder)}</span>`}</h3>
+      <div class="cmds"><div class="ttl"><span><i></i><i></i><i></i> fde-lite-platform/</span><button class="copy" data-copy="${esc(u.commands.join("\n"))}">複製全部</button></div>
       <pre>${u.commands.map(cmd).join("\n")}</pre></div></div>
 
     <div class="blk"><h3>✅ 檢核點 <small class="muted" style="font-weight:400;font-size:13px">做到了就打勾，每個 +10 XP</small></h3>
