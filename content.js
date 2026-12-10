@@ -47,11 +47,11 @@ window.UNITS = [
     xp: 100,
     sections: [
       { t: 0, title: "為什麼中小企業也需要「營運大腦」" },
-      { t: 120, title: "Palantir 平台五大模組拆解" },
-      { t: 300, title: "對應到開源工具：輕量版架構圖" },
-      { t: 450, title: "認識日光茶咖與它的資料" },
-      { t: 570, title: "Docker Compose 一鍵啟動" },
-      { t: 750, title: "逐一打開四個服務、跑檢核" }
+      { t: 150, title: "Palantir 平台五大模組拆解" },
+      { t: 305, title: "對應到開源工具：輕量版架構圖" },
+      { t: 432, title: "認識日光茶咖與它的資料" },
+      { t: 548, title: "Docker Compose 一鍵啟動" },
+      { t: 712, title: "逐一打開四個服務、跑檢核" }
     ],
     formula: "平台 ＝ 資料整合 ＋ 本體（業務語意）＋ AI 與動作 ＋ 應用介面 ＋ 治理",
     commands: [
@@ -118,11 +118,11 @@ window.UNITS = [
     xp: 100,
     sections: [
       { t: 0, title: "FDE 進駐的第一週在做什麼" },
-      { t: 120, title: "訪談店長、維修、倉管、總部" },
-      { t: 300, title: "用 bpmn.io 畫出報修流程" },
-      { t: 480, title: "找出痛點：哪裡在等、哪裡在猜" },
-      { t: 630, title: "三分法：程式、Agent、人" },
-      { t: 780, title: "寫下成功標準與評估方式" }
+      { t: 112, title: "訪談店長、維修、倉管、總部" },
+      { t: 245, title: "用 bpmn.io 畫出報修流程" },
+      { t: 395, title: "找出痛點：哪裡在等、哪裡在猜" },
+      { t: 488, title: "三分法：程式、Agent、人" },
+      { t: 700, title: "寫下成功標準與評估方式" }
     ],
     formula: "規律明確＋輸入可預期 → 程式｜規律明確＋輸入多變 → Agent｜需要領域判斷 → 人",
     commands: [
@@ -185,11 +185,11 @@ window.UNITS = [
     xp: 150,
     sections: [
       { t: 0, title: "資料在哪裡：盤點資料來源" },
-      { t: 120, title: "在 PostgreSQL 建立資料表" },
-      { t: 270, title: "n8n 入門：節點、連線、執行" },
-      { t: 420, title: "管線一：匯入 POS 銷售 CSV" },
-      { t: 600, title: "管線二：Webhook 接收報修表單" },
-      { t: 750, title: "檢查資料品質與筆數" }
+      { t: 166, title: "在 PostgreSQL 建立資料表" },
+      { t: 296, title: "n8n 入門：節點、連線、執行" },
+      { t: 435, title: "管線一：匯入 POS 銷售 CSV" },
+      { t: 584, title: "管線二：Webhook 接收報修表單" },
+      { t: 728, title: "檢查資料品質與筆數" }
     ],
     formula: "擷取（Extract）→ 轉換（Transform）→ 載入（Load）＋品質檢查",
     commands: [
@@ -252,11 +252,11 @@ window.UNITS = [
     xp: 150,
     sections: [
       { t: 0, title: "非結構化資料是企業最大的寶藏" },
-      { t: 120, title: "Docling 是什麼、怎麼安裝" },
-      { t: 270, title: "解析維修手冊：標題、段落、步驟" },
-      { t: 450, title: "解析報價單：表格變資料列" },
-      { t: 600, title: "切塊與向量化（nomic-embed-text）" },
-      { t: 760, title: "相似度查詢：找出相關段落" }
+      { t: 148, title: "Docling 是什麼、怎麼安裝" },
+      { t: 264, title: "解析維修手冊：標題、段落、步驟" },
+      { t: 388, title: "解析報價單：表格變資料列" },
+      { t: 513, title: "切塊與向量化（nomic-embed-text）" },
+      { t: 662, title: "相似度查詢：找出相關段落" }
     ],
     formula: "PDF → 結構化文件（標題／段落／表格）→ 切塊 → 向量 → 可檢索",
     commands: [
