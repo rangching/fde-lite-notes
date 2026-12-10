@@ -453,11 +453,11 @@ window.UNITS = [
     xp: 250,
     sections: [
       { t: 0, title: "沒有本體的 AI 會怎麼回答" },
-      { t: 120, title: "GraphRAG 的四個步驟" },
-      { t: 270, title: "找實體：從問題對應到門店與設備" },
-      { t: 420, title: "取子圖：用固定 Cypher 範本" },
-      { t: 570, title: "組合提示詞、呼叫本地模型" },
-      { t: 720, title: "驗證：答案附上可追溯的出處" }
+      { t: 134, title: "GraphRAG 的四個步驟" },
+      { t: 240, title: "找實體：從問題對應到門店與設備" },
+      { t: 338, title: "取子圖：用固定 Cypher 範本" },
+      { t: 500, title: "組合提示詞、呼叫本地模型" },
+      { t: 629, title: "驗證：答案附上可追溯的出處" }
     ],
     formula: "問題 → 實體 → 子圖（＋手冊段落）→ 模型 → 附出處的答案",
     commands: [
@@ -519,11 +519,11 @@ window.UNITS = [
     xp: 300,
     sections: [
       { t: 0, title: "從回答問題到採取行動" },
-      { t: 120, title: "MCP：讓 AI 用標準方式呼叫工具" },
-      { t: 270, title: "把本體動作寫成 MCP 工具" },
-      { t: 450, title: "提案模式與人工審核" },
-      { t: 600, title: "規則引擎：自動抓出批次 B2026-07" },
-      { t: 750, title: "稽核紀錄：誰、何時、做了什麼" }
+      { t: 146, title: "MCP：讓 AI 用標準方式呼叫工具" },
+      { t: 267, title: "把本體動作寫成 MCP 工具" },
+      { t: 403, title: "提案模式與人工審核" },
+      { t: 535, title: "規則引擎：自動抓出批次 B2026-07" },
+      { t: 662, title: "稽核紀錄：誰、何時、做了什麼" }
     ],
     formula: "觀察 → 提案 → 人審核 → 執行 → 記錄（每一步都可追溯）",
     commands: [
@@ -586,11 +586,11 @@ window.UNITS = [
     xp: 200,
     sections: [
       { t: 0, title: "誰會用、在哪裡用、多久用一次" },
-      { t: 120, title: "NocoDB：把資料表變成好用的表單" },
-      { t: 300, title: "Metabase：銷售與工單儀表板" },
-      { t: 480, title: "LINE 官方帳號與 Messaging API" },
-      { t: 630, title: "用 n8n 把提案送到店長 LINE" },
-      { t: 780, title: "試跑模式與正式上線" }
+      { t: 163, title: "NocoDB：把資料表變成好用的表單" },
+      { t: 312, title: "Metabase：銷售與工單儀表板" },
+      { t: 440, title: "LINE 官方帳號與 Messaging API" },
+      { t: 563, title: "用 n8n 把提案送到店長 LINE" },
+      { t: 686, title: "試跑模式與正式上線" }
     ],
     formula: "對的人 × 對的時間 × 對的地方 ＝ 會被使用的系統",
     commands: [
@@ -654,11 +654,11 @@ window.UNITS = [
     xp: 300,
     sections: [
       { t: 0, title: "主管的三個問題" },
-      { t: 120, title: "Keycloak：誰能看什麼、做什麼" },
-      { t: 300, title: "Phoenix：看見 Agent 的每一步" },
-      { t: 450, title: "promptfoo：用標準答案自動評測" },
-      { t: 600, title: "個資掃描與遮罩" },
-      { t: 720, title: "交付清單與投資報酬" }
+      { t: 103, title: "Keycloak：誰能看什麼、做什麼" },
+      { t: 240, title: "Phoenix：看見 Agent 的每一步" },
+      { t: 384, title: "promptfoo：用標準答案自動評測" },
+      { t: 513, title: "個資掃描與遮罩" },
+      { t: 618, title: "交付清單與投資報酬" }
     ],
     formula: "可上線 ＝ 權限 ＋ 可追蹤 ＋ 可評測 ＋ 合規 ＋ 算得出 ROI",
     commands: [
