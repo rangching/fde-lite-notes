@@ -318,11 +318,11 @@ window.UNITS = [
     xp: 200,
     sections: [
       { t: 0, title: "本體的三要素：物件、關係、規則與動作" },
-      { t: 150, title: "從訪談結果找出物件" },
-      { t: 300, title: "用 LinkML 寫物件與屬性" },
-      { t: 480, title: "定義關係：擁有、需要、存放於" },
-      { t: 630, title: "寫下規則與動作" },
-      { t: 780, title: "驗證本體、產生 Neo4j 約束" }
+      { t: 144, title: "從訪談結果找出物件" },
+      { t: 252, title: "用 LinkML 寫物件與屬性" },
+      { t: 371, title: "定義關係：擁有、需要、存放於" },
+      { t: 492, title: "寫下規則與動作" },
+      { t: 630, title: "驗證本體、產生 Neo4j 約束" }
     ],
     formula: "本體 ＝ 物件（名詞）＋ 關係（連結）＋ 規則（條件）＋ 動作（動詞）",
     commands: [
@@ -386,11 +386,11 @@ window.UNITS = [
     xp: 200,
     sections: [
       { t: 0, title: "Foundry 的「檔案變物件」在做什麼" },
-      { t: 120, title: "映射設定：哪個欄位變哪個屬性" },
-      { t: 270, title: "寫入節點：MERGE 避免重複" },
-      { t: 420, title: "寫入關係" },
-      { t: 570, title: "Cypher 查詢：從中山店走到北倉水泵" },
-      { t: 750, title: "在 Neo4j Browser 看見批次 B2026-07" }
+      { t: 146, title: "映射設定：哪個欄位變哪個屬性" },
+      { t: 264, title: "寫入節點：MERGE 避免重複" },
+      { t: 391, title: "寫入關係" },
+      { t: 515, title: "Cypher 查詢：從中山店走到北倉水泵" },
+      { t: 648, title: "在 Neo4j Browser 看見批次 B2026-07" }
     ],
     formula: "資料表的列 → 物件；外鍵 → 關係；欄位 → 屬性；每個物件記住它的來源",
     commands: [
