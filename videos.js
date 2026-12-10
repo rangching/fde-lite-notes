@@ -15,7 +15,7 @@ window.VIDEO_LINKS = {
   u04: { youtube: "pBL3COKCQuU", mp4: "", duration: "14:39", sections: [0, 147.9, 263.9, 388.3, 512.9, 661.9], noVoice: "", short: "" },
   u05: { youtube: "c-L5E8Uh154", mp4: "", duration: "14:42", sections: [0, 143.8, 251.8, 371.1, 492.1, 629.7], noVoice: "", short: "" },
   u06: { youtube: "Mh8OtwPRJJ0", mp4: "", duration: "14:34", sections: [0, 146.3, 264, 391.1, 515.3, 647.9], noVoice: "", short: "" },
-  u07: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u07: { youtube: "XgXAuCwBKgs", mp4: "", duration: "14:50", sections: [0, 133.7, 240.4, 338, 499.9, 628.6], noVoice: "", short: "" },
   u08: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u09: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u10: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" }
